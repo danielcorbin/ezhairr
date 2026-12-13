@@ -6,7 +6,7 @@
       --sand:    #D4C4A8;
       --ivory:   #F5EFE6;
       --cream:   #FAF6F0;
-      --ff-display: 'Cormorant Garamond', Georgia, serif;
+      --ff-display: 'Hello Paris Serif', Georgia, serif;
       --ff-body:    'Montserrat', sans-serif;
       --transition: 0.35s ease;
     }
@@ -257,7 +257,7 @@
       pointer-events: all;
     }
     .mobile-menu a {
-      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-family: 'Hello Paris Serif', Georgia, serif;
       font-size: 2.2rem;
       font-weight: 300;
       color: var(--cream);
